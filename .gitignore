@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# تجاهل قاعدة البيانات المحلية الخاصة بك
+my_projects_for_learn/data_from_script.db
